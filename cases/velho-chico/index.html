@@ -946,6 +946,15 @@
       .yv-invest { grid-template-columns: 1fr; gap: 18px; }
       .yv-inv-arrow { display: none; }
     }
+
+    .yv-real { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; margin-bottom: 26px; padding: 10px 16px 10px 14px; border: 1px solid rgba(184,215,166,.45); border-radius: 999px; background: rgba(9,9,8,.6); backdrop-filter: blur(6px); }
+    .yv-real-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--success); box-shadow: 0 0 0 0 rgba(184,215,166,.6); animation: yv-pulse 2.2s infinite; }
+    .yv-real b { color: var(--success); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; }
+    .yv-real span:last-child { color: #d8d0c4; font-size: 12px; }
+    .yv-note strong { color: #b8b1a8; font-weight: 700; }
+    @keyframes yv-pulse { 0% { box-shadow: 0 0 0 0 rgba(184,215,166,.6); } 70% { box-shadow: 0 0 0 10px rgba(184,215,166,0); } 100% { box-shadow: 0 0 0 0 rgba(184,215,166,0); } }
+    @media (prefers-reduced-motion: reduce) { .yv-real-dot { animation: none; } }
+    @media (max-width: 620px) { .yv-real { border-radius: 18px; } }
 </style>
 </head>
 <body>
@@ -1562,6 +1571,7 @@
         <img class="yv-photo" src="assets/story/estrutura-piscina.webp" alt="" loading="lazy" />
         <div class="shell yv-hero-inner">
           <div data-reveal>
+            <div class="yv-real"><span class="yv-real-dot" aria-hidden="true"></span><b>Caso real</b><span>Cliente XPLO · Pousada Velho Chico · Icaraizinho/CE</span></div>
             <p class="eyebrow">Capítulo 05 · Um ano depois</p>
             <h2 class="section-title">Mesma pousada. Mesmos meses. <em>Outro patamar.</em></h2>
           </div>
@@ -1618,7 +1628,7 @@
             <div class="yv-inv-num now"><small>Anúncios · set–nov 2026</small><strong>R$ 36.476</strong></div>
           </div>
 
-          <p class="yv-note">Faturamento de set/25 a jul/26: soma das reservas registradas no Artaxnet. De ago/26 a nov/26: relatório oficial do sistema da pousada. Valores arredondados. Investimento: contas do Meta Ads e do Google Ads. Jun–ago/25 ficaram de fora porque a pousada ainda não usava o Artaxnet. O resultado reflete a operação como um todo, não apenas a mídia paga.</p>
+          <p class="yv-note"><strong>Números reais da Pousada Velho Chico, cliente da XPLO.</strong> Faturamento de set/25 a jul/26: soma das reservas registradas no Artaxnet. De ago/26 a nov/26: relatório oficial do sistema da pousada. Valores arredondados. Investimento: contas do Meta Ads e do Google Ads. Jun–ago/25 ficaram de fora porque a pousada ainda não usava o Artaxnet. O resultado reflete a operação como um todo, não apenas a mídia paga.</p>
         </div>
       </div>
     </section>
