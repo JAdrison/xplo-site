@@ -31,6 +31,7 @@
     <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
       <a href="#como-funciona">Como funciona</a>
       <a href="#resultados">Resultados</a>
+      <a href="/concierge/">Concierge</a>
       <a href="#duvidas">Dúvidas</a>
       <a class="nav-cta" href="#diagnostico">Quero meu diagnóstico gratuito</a>
     </nav>
@@ -337,5 +338,18 @@
 
   <script src="v1.js"></script>
   <script src="lead-form.js"></script>
+  <script>
+    if (location.hash === '#privacidade') {
+      window.addEventListener('load', async () => {
+        await document.fonts.ready
+        requestAnimationFrame(() => {
+          const privacy = document.getElementById('privacidade')
+          if (!privacy || location.hash !== '#privacidade') return
+          privacy.querySelector('details').open = true
+          privacy.scrollIntoView({ behavior: 'instant', block: 'center' })
+        })
+      }, { once: true })
+    }
+  </script>
 </body>
 </html>
