@@ -16,8 +16,8 @@
 <link rel="icon" href="midia/sino.svg">
 <link rel="preload" href="midia/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="midia/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="estilo.css?v=7">
-<script defer src="pagina.js?v=7"></script>
+<link rel="stylesheet" href="estilo.css?v=8">
+<script defer src="pagina.js?v=8"></script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir ao conteúdo</a>
@@ -128,14 +128,56 @@
 <figure><button class="screen" aria-label="Ampliar tela do Concierge"><img loading="lazy" id="screen" width="1344" height="994" src="midia/inicio.webp" alt="Visão geral com a pousada, o valor das estadias e os recebimentos."><span><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-maximize-2" aria-hidden="true" focusable="false"><path d="M15 3h6v6"></path><path d="m21 3-7 7"></path><path d="m3 21 7-7"></path><path d="M9 21H3v-6"></path></svg></span></button>
 <figcaption>Tela do Concierge com dados fictícios <button id="zoom">Ampliar <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-maximize-2" aria-hidden="true" focusable="false"><path d="M15 3h6v6"></path><path d="m21 3-7 7"></path><path d="m3 21 7-7"></path><path d="M9 21H3v-6"></path></svg></button></figcaption></figure>
 </section>
-<section id="videos" class="films shell">
-<h2>O Concierge em vídeo</h2>
-<div class="reels">
-<button data-video="filme"><img loading="lazy" src="midia/filme-capa.jpg" alt=""><span class="play"></span><time>1:07</time><strong>Por que o Concierge?</strong></button>
-<button data-video="reserva"><img loading="lazy" src="midia/reserva-capa.jpg" alt=""><span class="play"></span><time>0:28</time><strong>Do WhatsApp ao mapa de reservas</strong></button>
-<button data-video="gestao"><img loading="lazy" src="midia/gestao-capa.jpg" alt=""><span class="play"></span><time>0:31</time><strong>O que entrou e o que falta receber?</strong></button>
-</div>
+<div id="videos" class="shell">
+<section class="walkthrough" id="reservas-diretas" aria-labelledby="titulo-reservas">
+  <h2 id="titulo-reservas">Do WhatsApp ao <em>mapa de reservas</em></h2>
+  <button class="demo-cover" type="button" data-video="reserva" aria-label="Assistir à demonstração de reservas diretas, 28 segundos">
+    <img loading="lazy" width="1200" height="1040" src="midia/reserva-capa.jpg" alt="">
+    <span class="demo-watch"><span class="play"></span>Ver demonstração <time datetime="PT28S">0:28</time></span>
+  </button>
+  <div class="chapters">
+    <details name="reserva" open>
+      <summary>Disponibilidade por período</summary>
+      <p>Um casal quer ficar de sexta a domingo? Informe as datas e o número de hóspedes para ver quais quartos estão livres nas duas noites.</p>
+      <button type="button" data-video="reserva" data-start="5.96">Ver no vídeo <time datetime="PT6S">0:06</time></button>
+    </details>
+    <details name="reserva">
+      <summary>Valor da estadia</summary>
+      <p>Compare as suítes disponíveis e responda pelo WhatsApp com o preço total de cada opção.</p>
+      <button type="button" data-video="reserva" data-start="10.9">Ver no vídeo <time datetime="PT11S">0:11</time></button>
+    </details>
+    <details name="reserva">
+      <summary>Sinal e confirmação da reserva</summary>
+      <p>Registre o sinal recebido e salve a reserva. Quem assumir o próximo turno já vê no mapa qual suíte ficou ocupada e por quantas noites.</p>
+      <button type="button" data-video="reserva" data-start="17.2">Ver no vídeo <time datetime="PT17S">0:17</time></button>
+    </details>
+  </div>
 </section>
+<section class="walkthrough" id="relatorios" aria-labelledby="titulo-relatorios">
+  <h2 id="titulo-relatorios">Seus relatórios financeiros <em>na palma da mão</em></h2>
+  <button class="demo-cover" type="button" data-video="gestao" aria-label="Assistir à demonstração dos relatórios financeiros, 31 segundos">
+    <img loading="lazy" width="1200" height="1040" src="midia/gestao-capa.jpg" alt="">
+    <span class="demo-watch"><span class="play"></span>Ver demonstração <time datetime="PT31S">0:31</time></span>
+  </button>
+  <div class="chapters">
+    <details name="gestao" open>
+      <summary>Faturamento e fluxo de caixa</summary>
+      <p>Quanto entrou de fato no caixa? Escolha o mês e compare o valor das estadias com os recebimentos e as despesas do período.</p>
+      <button type="button" data-video="gestao" data-start="8.08">Ver no vídeo <time datetime="PT8S">0:08</time></button>
+    </details>
+    <details name="gestao">
+      <summary>Cobranças</summary>
+      <p>Veja o saldo estimado de cada reserva em aberto. Confira os pagamentos e as despesas antes de cobrar o hóspede.</p>
+      <button type="button" data-video="gestao" data-start="15.72">Ver no vídeo <time datetime="PT16S">0:16</time></button>
+    </details>
+    <details name="gestao">
+      <summary>Ocupação</summary>
+      <p>Acompanhe a ocupação do mês. No exemplo do vídeo, a pousada tem 99 das 168 diárias reservadas em fevereiro, o que representa 58,9% de ocupação.</p>
+      <button type="button" data-video="gestao" data-start="6.8">Ver no vídeo <time datetime="PT7S">0:07</time></button>
+    </details>
+  </div>
+</section>
+</div>
 <section class="offer shell" id="plano"><div class="promise">
 <img loading="lazy" width="720" height="933" src="midia/sail.webp" alt="">
 <h2>“Posso reservar<br>direto com vocês?”</h2>

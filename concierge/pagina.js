@@ -141,7 +141,7 @@ function zoom(){
  img.tabIndex=0;img.role='button';img.setAttribute('aria-label','Alternar ampliação da tela');img.onclick=enlarge;img.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();enlarge()}}
 }
 $('.screen').onclick=zoom;$('#zoom').onclick=zoom;
-const videos={filme:'Por que o Concierge?',reserva:'Do WhatsApp ao mapa de reservas',gestao:'O que entrou e o que falta receber?'};
+const videos={reserva:'Do WhatsApp ao mapa de reservas',gestao:'O que entrou e o que falta receber?'};
 all('button[data-video]').forEach(b=>b.onclick=()=>{
  const key=b.dataset.video;
  const video=document.createElement('video');
@@ -170,6 +170,7 @@ all('button[data-video]').forEach(b=>b.onclick=()=>{
  sizing();
  video.addEventListener('playing',()=>track('video_iniciado',{name:key}),{once:true});
  video.onended=()=>track('video_completo',{name:key});
+ if(b.dataset.start)video.currentTime=Number(b.dataset.start);
  video.play().catch(()=>{});
 });
 $('#exit').onclick=()=>dialog.close();

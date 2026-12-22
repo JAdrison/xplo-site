@@ -87,7 +87,7 @@ h2{font-size:clamp(46px,4.2vw,67px);letter-spacing:-.063em}
 #status .ticket{flex-shrink:0}
 .rule{gap:14px;border-top:1px solid #ffffff33;margin-top:54px;padding-top:27px;color:#d6e3dc;font-size:14px;letter-spacing:0}
 .rule svg{width:21px}
-.tour,.films,.faq{padding-block:clamp(84px,8vw,142px)}
+.tour,.faq{padding-block:clamp(84px,8vw,142px)}
 .tour{grid-template-columns:34% 60%}
 .tour h2{margin-bottom:38px}
 .choices button{border-top:1px solid var(--line);padding:20px 0;width:100%;font-size:18px;gap:14px;font-weight:655;text-align:left;transition:color .22s}
@@ -105,16 +105,6 @@ h2{font-size:clamp(46px,4.2vw,67px);letter-spacing:-.063em}
 figcaption{margin-top:23px;justify-content:space-between;font-size:12px;color:#58645d;gap:22px}
 #zoom{font-weight:720;gap:6px;color:var(--pine);min-height:36px}
 #zoom svg{width:14px}
-.films{border-top:1px solid var(--line);padding-top:74px}
-.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:47px}
-.reels button{aspect-ratio:1.2;position:relative;overflow:hidden;border-radius:25px;isolation:isolate;color:white;display:flex;align-items:flex-end;padding:28px;text-align:left}
-.reels button:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(#0a100f39,transparent 43%,#031e1cf2)}
-.reels img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;z-index:-2;transition:transform .6s}
-.reels button:first-child img{object-position:50% 30%}
-.reels button:hover img{transform:scale(1.04)}
-.reels strong{font-weight:630;font-size:clamp(18px,1.62vw,25px);letter-spacing:-.04em}
-.reels .play{background:#fffa;color:var(--pine);position:absolute;top:46%;left:50%;translate:-50% -50%;width:clamp(54px,4.4vw,72px)}
-.reels time{position:absolute;top:20px;right:20px;background:#11211ebd;backdrop-filter:blur(9px);padding:5px 10px;border-radius:11px;font-size:13px;font-weight:635}
 .offer{background:#eee6d9;position:relative;isolation:isolate;overflow:hidden;grid-template-columns:47% 47%;padding:clamp(45px,5.6vw,95px);border-radius:37px}
 .offer:before{content:'';position:absolute;top:-16%;left:-10%;z-index:-1;opacity:.17;filter:blur(8px);width:72%;height:90%;background:url(midia/brisa.svg) no-repeat top left;background-size:contain}
 .promise h2{font-size:clamp(39px,3.64vw,58px)}
@@ -188,7 +178,6 @@ button:disabled{opacity:.6;cursor:initial}
  .offer{padding:32px;gap:4%;grid-template-columns:42% 54%}
  .price{padding:26px}
  .promise h2{font-size:3.9vw}
- .reels{gap:14px}.reels button{aspect-ratio:.88;padding:20px;border-radius:20px}
  .close .button{padding:0 19px;gap:14px;flex-shrink:0}
 }
 @media(max-width:767px){
@@ -214,7 +203,7 @@ button:disabled{opacity:.6;cursor:initial}
  .play{width:34px}
  .fine{font-size:12px}
 
- .live,.tour,.films,.faq{padding-block:64px}
+ .live,.tour,.faq{padding-block:64px}
  .example,.tour,.offer,.faq{grid-template-columns:100%;gap:30px}
  .role{display:contents}
  .role>p:not(.kicker),.promise>p:not(.kicker){width:100%;font-size:16px}
@@ -241,10 +230,6 @@ button:disabled{opacity:.6;cursor:initial}
  .screen span{width:34px;height:34px;bottom:10px;right:10px}
  .screen span svg{width:17px}
  figcaption{font-size:11px;margin-top:13px}
- .reels{grid-template-columns:1fr;margin-top:28px}
- .reels button{aspect-ratio:1.83}
- .reels img{object-position:center 45%}
- .reels time{top:14px;right:14px}.reels strong{font-size:19px}
  .offer{padding:37px 17px 17px;border-radius:27px;background:linear-gradient(10deg,#eadcca,#f3eae0)}
  .promise{padding-inline:7px}
  .price{padding:22px;border-radius:19px}
@@ -313,7 +298,6 @@ video::cue{background-color:#071a16e6;color:#fff;font-family:Arial,sans-serif;fo
 
  .role .button{margin-top:17px;min-height:54px}
  .tour h2 br{display:none}
- .reels strong{letter-spacing:-.02em}
 }
 @media(max-width:375px){
  .head{gap:5px;padding-left:10px}
@@ -380,12 +364,6 @@ h2{font-family:var(--serif);letter-spacing:-.028em;font-weight:400;line-height:1
 .rule{margin-top:42px;padding-top:21px}
 .screen{border-radius:14px}
 .tour h2{max-width:7em}
-.films h2{font-family:Manrope,Arial,sans-serif;font-size:clamp(30px,3.2vw,52px);font-weight:530;letter-spacing:-.055em}
-.reels{grid-template-columns:1.24fr 1fr 1fr;gap:16px;margin-top:32px}
-.reels button{border-radius:13px;aspect-ratio:auto;min-height:clamp(290px,26vw,412px);padding:24px}
-.reels .play{top:23px;left:23px;translate:none;width:44px}
-.reels button:before{background:linear-gradient(#05161544,transparent 38%,#031914eb)}
-.reels time{background:#031c1ac9;top:29px}
 .offer{grid-template-columns:1fr 1fr;background:#ede7dd;padding:0;gap:0;border-radius:14px;align-items:stretch}
 .offer:before{display:none}
 .promise,.price{padding:clamp(34px,4.8vw,83px)}
@@ -408,8 +386,6 @@ h2{font-family:var(--serif);letter-spacing:-.028em;font-weight:400;line-height:1
  .promise,.price{padding:29px}
  .role h2,.tour h2{font-size:5.45vw}
  .places button{font-size:13px}
- .reels button{padding:17px}
- .reels{grid-template-columns:repeat(3,1fr)}
 }
 @media(max-width:767px){
 
@@ -441,10 +417,6 @@ h2{font-family:var(--serif);letter-spacing:-.028em;font-weight:400;line-height:1
  .sample[data-kind=casa] .grid{grid-template-rows:53px 0 74px 0}
  .rule{margin-top:27px}
  .role .button{margin-top:16px}
- .reels{grid-template-columns:100%}
- .reels button{min-height:0;aspect-ratio:1.85;padding:20px}
- .reels .play{width:38px;top:16px;left:18px}
- .reels time{top:20px}
  .offer{grid-template-columns:100%}
  .price,.promise{padding:clamp(20px,5.9vw,34px)}
  .promise{padding-top:112px}
@@ -656,4 +628,38 @@ h2{font-family:var(--serif);letter-spacing:-.028em;font-weight:400;line-height:1
  .film-cover .play{width:clamp(48px,13vw,66px)}
  .film-title{font-size:clamp(14px,4vw,18px)}
  .film-cover time{font-size:12px;padding:2px 8px}
+}
+
+/* Demonstrações de reservas e gestão */
+.walkthrough{display:grid;grid-template-columns:1.12fr 1fr;grid-template-areas:"cover title" "cover topics";column-gap:clamp(40px,6.2vw,96px);align-content:center;padding-block:clamp(58px,6vw,96px);border-top:1px solid var(--line)}
+.walkthrough:nth-child(even){grid-template-columns:1fr 1.12fr;grid-template-areas:"title cover" "topics cover"}
+.walkthrough h2{grid-area:title;align-self:end;font-size:clamp(42px,4.35vw,68px);text-wrap:balance;margin:0 0 clamp(24px,2.2vw,34px)}
+.walkthrough h2 em{display:block;color:#28604f}
+.demo-cover{grid-area:cover;align-self:center;width:100%;position:relative;isolation:isolate;overflow:hidden;aspect-ratio:1.25;border-radius:clamp(15px,1.5vw,23px);display:flex;justify-content:center;align-items:flex-end;padding-bottom:5.5%;background:var(--pine)}
+.demo-cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}
+.demo-watch{display:flex;gap:11px;align-items:center;background:#fffdf5f5;border-radius:50px;font-weight:650;font-size:clamp(13px,1.05vw,16px);color:var(--pine);padding:7px 17px 7px 7px;box-shadow:0 4px 18px #11261924}
+.demo-watch time{padding-left:11px;border-left:1px solid #17463640;font-size:.9em}
+.demo-watch .play{background:var(--pine);color:white;width:clamp(30px,2.65vw,40px);border:0}
+.demo-cover:hover .play,.demo-cover:focus-visible .play{background:#28604f;color:white}
+.chapters{grid-area:topics;align-self:start}
+.chapters summary{min-height:clamp(60px,4.8vw,76px);padding:13px 0;gap:12px;line-height:1.3;font-size:clamp(17px,1.36vw,21px)}
+.chapters summary:after{color:#396651;line-height:1}
+.chapters summary:hover,.chapters details[open] summary{color:#28604f}
+.chapters p{padding:0 4% 0 0;font-size:clamp(15px,1.1vw,17px);line-height:1.55}
+.chapters button{display:inline-flex;align-items:center;gap:7px;min-height:44px;margin:3px 0 8px;font-size:14px;color:var(--pine);font-weight:680}
+.chapters button:before{content:"";width:10px;height:12px;clip-path:polygon(0 0,100% 50%,0 100%);background:currentColor}
+.chapters time{font-size:13px;color:#775231}
+.chapters button:hover{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:900px){
+ .walkthrough,.walkthrough:nth-child(even){grid-template-columns:100%;grid-template-areas:"title" "cover" "topics";gap:24px;max-width:620px;margin:auto;padding-block:48px}
+ .walkthrough h2{margin:0;font-size:clamp(36px,9vw,56px)}
+ .demo-cover{aspect-ratio:1.52;padding-bottom:3%}
+ .demo-cover img{object-position:50% 59%}
+ .demo-watch{font-size:13px;gap:8px;padding:5px 13px 5px 5px}
+ .demo-watch .play{width:28px}
+ .chapters p{padding:0}
+}
+@media(max-width:460px){
+ .demo-cover{aspect-ratio:1.27;padding-bottom:4%}
+ .chapters summary{font-size:16px}
 }
