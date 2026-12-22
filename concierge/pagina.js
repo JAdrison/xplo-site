@@ -97,7 +97,39 @@ tabs.forEach(tab=>{tab.onclick=()=>{
  track('tela',{name:id})
 }});
 const dialog=$('#media'),viewer=$('#viewer');
+const filmStage=$('.film-stage'), cover=$('.film-cover');
+cover.addEventListener('click',event=>{
+ if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+ event.preventDefault();
+ const film=document.createElement('video');
+ film.controls=true;
+ film.playsInline=true;
+ film.poster='midia/filme-capa.jpg';
+ film.src=cover.href;
+ film.setAttribute('aria-label','Conheça o Concierge. Demonstração com dados fictícios e narração por IA.');
+ const cc=document.createElement('track');
+ cc.kind='captions';cc.label='Português';cc.srclang='pt-BR';cc.src='midia/filme.vtt';cc.default=true;
+ film.append(cc);
+ film.addEventListener('playing',()=>track('video_iniciado',{name:'filme',position:'inicio'}),{once:true});
+ film.addEventListener('ended',()=>{
+  track('video_completo',{name:'filme',position:'inicio'});
+  if(!document.fullscreenElement && !film.webkitDisplayingFullscreen){
+   const focused=document.activeElement===film;
+   filmStage.replaceChildren(cover);
+   if(focused)cover.focus({preventScroll:true});
+  }
+ });
+ film.addEventListener('error',()=>{
+  const fallback=document.createElement('a');
+  fallback.href=cover.href;fallback.textContent='Abrir vídeo da apresentação';
+  filmStage.replaceChildren(fallback);
+ });
+ filmStage.replaceChildren(film);
+ film.focus({preventScroll:true});
+ film.play().catch(()=>{ /* Os controles nativos continuam disponíveis. */ });
+});
 function show(title,note,picture=false){
+ filmStage.querySelector('video')?.pause();
  $('#modalTitle').textContent=title;$('#note').textContent=note;dialog.classList.toggle('pic',picture);dialog.showModal();dialog.scrollTop=0;viewer.scrollTop=0;viewer.scrollLeft=0;
 }
 function zoom(){
@@ -155,6 +187,7 @@ const info=$('#connection'),jump=info.querySelector('a');
 all('[data-node]').forEach(link=>{
  link.onclick=()=>{
   const key=link.dataset.node;
+  filmStage.querySelector("video")?.pause();
   const [title,status,copy,label,href,screen]=nodeInfo[key];
   $('#nodeTitle').textContent=title;
   $('#nodeStatus').textContent=status;
