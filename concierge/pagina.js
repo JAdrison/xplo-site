@@ -106,9 +106,9 @@ cover.addEventListener('click',event=>{
  film.playsInline=true;
  film.poster='midia/filme-capa.jpg';
  film.src=cover.href;
- film.setAttribute('aria-label','Conheça o Concierge. Demonstração com dados fictícios e narração por IA.');
+ film.setAttribute('aria-label','Conheça o Concierge. Vídeo com dados fictícios e narração por IA.');
  const cc=document.createElement('track');
- cc.kind='captions';cc.label='Português';cc.srclang='pt-BR';cc.src='midia/filme.vtt';cc.default=true;
+ cc.kind='captions';cc.label='Português';cc.srclang='pt-BR';cc.src='midia/filme.vtt?v=2';cc.default=true;
  film.append(cc);
  film.addEventListener('playing',()=>track('video_iniciado',{name:'filme',position:'inicio'}),{once:true});
  film.addEventListener('ended',()=>{
