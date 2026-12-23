@@ -661,3 +661,29 @@ h2{font-family:var(--serif);letter-spacing:-.028em;font-weight:400;line-height:1
  .demo-cover{aspect-ratio:1.27;padding-bottom:4%}
  .chapters summary{font-size:16px}
 }
+
+.access-actions{display:flex;align-items:center;gap:10px}
+.system-login{min-height:46px;padding:0 20px;gap:0;white-space:nowrap;font-size:14px}
+.system-login span{white-space:pre}
+@media(max-width:1240px){
+ .system-login span{display:none}
+ .system-login{min-height:40px;font-size:13px;padding-inline:16px}
+ .access-actions{gap:7px}
+}
+@media(min-width:768px) and (max-width:1100px){
+ .head nav{gap:14px;font-size:13px}
+ .head .top-talk{padding-inline:12px;font-size:12px;gap:5px;min-height:40px}
+ .head .top-talk span{display:none}
+ .head .top-talk b{display:inline}
+}
+@media(max-width:767px){
+ .access-actions{margin-left:auto}
+ .head .top-talk{background:transparent;color:var(--pine)}
+ .head .top-talk:hover{background:var(--pine);color:white}
+}
+@media(max-width:410px),(min-width:768px) and (max-width:880px){
+ .head .top-talk{display:flex;width:38px;padding:0}
+ .head .top-talk :is(b,span,svg:not(.contact-icon)){display:none}
+ .head .top-talk svg.contact-icon{display:block;width:20px;height:20px}
+}
+.top-talk .contact-icon{display:none}
